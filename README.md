@@ -1,14 +1,10 @@
 # Houseplant Performance Review
 
-[![make.fun](https://img.shields.io/badge/make.fun-entry-brightgreen)](https://make.fun)
-[![make.fun](https://img.shields.io/badge/make.fun-one--liner-blue)](https://make.fun)
-[![make.fun](https://img.shields.io/badge/make.fun-humor-orange)](https://make.fun)
+[![make.fun · u-crisp-walrus-32-your-houseplant-writes-your-8bce241f](https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-houseplant-writes-your-8bce241f)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/rixie712/houseplant-performance-review/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-houseplant-writes-your-8bce241f)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/rixie712/houseplant-performance-review/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-houseplant-writes-your-8bce241f).
 
-A tiny program that delivers one English joke line about a houseplant
-finally getting the performance review it never asked for.
-
-The plant has been quietly photosynthesizing through every meeting,
-and now management wants a word about its attitude toward sunlight.
+A one line entry where a houseplant gets the performance review it never asked for, graded on watering, sunlight, and very quiet resentment.
 
 ## Run
 
@@ -16,9 +12,7 @@ and now management wants a word about its attitude toward sunlight.
 python3 main.py
 ```
 
-## Output
-
-The joke is written to `/output/entry.txt` as a single line.
+The program writes its single line to `/output/entry.txt`.
 
 ## License
 
