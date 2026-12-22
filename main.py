@@ -1,4 +1,4 @@
-"""Houseplant performance review, first draft after team review.
+"""Houseplant performance review, revised after team review.
 Gemini pushed surreal boardroom imagery; kept the concrete
 appraisal form instead: watering, light, verdict, transfer request.
 """
